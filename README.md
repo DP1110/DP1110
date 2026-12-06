@@ -142,14 +142,14 @@ Fresh repos (last 2 weeks) in AI agents, LLMs, RAG and security. Refreshed daily
 <!--TRENDING:START-->
 | Repo | What it does | Lang | Stars |
 |:--|:--|:--:|--:|
-| [**wrong-nebula/forma**](https://github.com/wrong-nebula/forma) | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling en… | Rust | ⭐ 8.5k |
-| [**alesha-pro/llm.asm**](https://github.com/alesha-pro/llm.asm) | Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-… | Assembly | ⭐ 5.9k |
-| [**nexu-io/opengame**](https://github.com/nexu-io/opengame) | The Super Game Agent — ship your first <!--TRENDING:START-->00K game with AI. Unity & Unreal for 20+ coding… | TypeScript | ⭐ 5.6k |
-| [**DeadInternetStudios/100x-engineer-skill**](https://github.com/DeadInternetStudios/100x-engineer-skill) | 100x is a skill by a former Cursor engineer that turns prompts into formally verified, pr… | JavaScript | ⭐ 4.4k |
-| [**clipy-recorder/clipy**](https://github.com/clipy-recorder/clipy) | The AI-native screen recorder. Record your screen and talk; the people you share it with… | Rust | ⭐ 2k |
-| [**erkamyaman/safe-anything**](https://github.com/erkamyaman/safe-anything) | Find the holes before someone else does. A security reviewer for your code and your AI ag… | Rust | ⭐ 1k |
+| [**wrong-nebula/forma**](https://github.com/wrong-nebula/forma) | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling en… | Rust | ⭐ 10.6k |
+| [**alesha-pro/llm.asm**](https://github.com/alesha-pro/llm.asm) | Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-… | Assembly | ⭐ 6.2k |
+| [**nexu-io/opengame**](https://github.com/nexu-io/opengame) | The Super Game Agent — ship your first <!--TRENDING:START-->00K game with AI. Unity & Unreal for 20+ coding… | TypeScript | ⭐ 5.7k |
+| [**DeadInternetStudios/100x-engineer-skill**](https://github.com/DeadInternetStudios/100x-engineer-skill) | 100x is a skill by a former Cursor engineer that turns prompts into formally verified, pr… | JavaScript | ⭐ 4.6k |
+| [**rinbayconra1977/mit-institute-free-ai-api**](https://github.com/rinbayconra1977/mit-institute-free-ai-api) | Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Cla… | — | ⭐ 1.3k |
+| [**okimesem1983/blender-ai-mcp-addon**](https://github.com/okimesem1983/blender-ai-mcp-addon) | AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows.… | — | ⭐ 1.3k |
 
-<sub>Auto-updated 2026-12-05 · new repos from the last 14 days in `ai-agents`, `llm`, `rag`, `cybersecurity`</sub>
+<sub>Auto-updated 2026-12-06 · new repos from the last 14 days in `ai-agents`, `llm`, `rag`, `cybersecurity`</sub>
 <!--TRENDING:END-->
 
 <img src="./assets/theme/neon-cyan/divider.svg" width="100%" alt="" />
