@@ -142,14 +142,14 @@ Fresh repos (last 2 weeks) in AI agents, LLMs, RAG and security. Refreshed daily
 <!--TRENDING:START-->
 | Repo | What it does | Lang | Stars |
 |:--|:--|:--:|--:|
-| [**wrong-nebula/forma**](https://github.com/wrong-nebula/forma) | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling en… | Rust | ⭐ 12.1k |
-| [**alesha-pro/llm.asm**](https://github.com/alesha-pro/llm.asm) | Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-… | Assembly | ⭐ 6.5k |
-| [**nexu-io/opengame**](https://github.com/nexu-io/opengame) | The Super Game Agent — ship your first <!--TRENDING:START-->00K game with AI. Unity & Unreal for 20+ coding… | TypeScript | ⭐ 6k |
-| [**HKUDS/Game-Anything**](https://github.com/HKUDS/Game-Anything) | Game-Anything: Play Games. Learn Anything | JavaScript | ⭐ 1.6k |
-| [**okimesem1983/blender-ai-mcp-addon**](https://github.com/okimesem1983/blender-ai-mcp-addon) | AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows.… | — | ⭐ 1.6k |
-| [**sherwinvishesh/clara**](https://github.com/sherwinvishesh/clara) | Project management for software teams that work with coding agents. The board is Markdown… | TypeScript | ⭐ 981 |
+| [**wrong-nebula/sculta**](https://github.com/wrong-nebula/sculta) | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling en… | Rust | ⭐ 13.5k |
+| [**alesha-pro/llm.asm**](https://github.com/alesha-pro/llm.asm) | Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-… | Assembly | ⭐ 6.7k |
+| [**nexu-io/opengame**](https://github.com/nexu-io/opengame) | The Super Game Agent — ship your first <!--TRENDING:START-->00K game with AI. Unity & Unreal for 20+ coding… | TypeScript | ⭐ 6.2k |
+| [**HKUDS/Game-Anything**](https://github.com/HKUDS/Game-Anything) | Game-Anything: Play Games. Learn Anything | JavaScript | ⭐ 3.3k |
+| [**sherwinvishesh/clara**](https://github.com/sherwinvishesh/clara) | Project management for software teams that work with coding agents. The board is Markdown… | TypeScript | ⭐ 994 |
+| [**EL4CTEO/rust-blender-mcp**](https://github.com/EL4CTEO/rust-blender-mcp) | Blender MCP, in Rust. 20x faster tool calls. | Rust | ⭐ 916 |
 
-<sub>Auto-updated 2026-12-07 · new repos from the last 14 days in `ai-agents`, `llm`, `rag`, `cybersecurity`</sub>
+<sub>Auto-updated 2026-12-08 · new repos from the last 14 days in `ai-agents`, `llm`, `rag`, `cybersecurity`</sub>
 <!--TRENDING:END-->
 
 <img src="./assets/theme/neon-cyan/divider.svg" width="100%" alt="" />
