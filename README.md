@@ -142,14 +142,14 @@ Fresh repos (last 2 weeks) in AI agents, LLMs, RAG and security. Refreshed daily
 <!--TRENDING:START-->
 | Repo | What it does | Lang | Stars |
 |:--|:--|:--:|--:|
-| [**wrong-nebula/sculta**](https://github.com/wrong-nebula/sculta) | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headle… | Rust | ⭐ 15k |
-| [**HKUDS/Game-Anything**](https://github.com/HKUDS/Game-Anything) | Game-Anything: Play Games. Learn Anything | JavaScript | ⭐ 4.2k |
-| [**liebridunin1973/meshmuse**](https://github.com/liebridunin1973/meshmuse) | AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds obj… | — | ⭐ 1.2k |
-| [**EL4CTEO/rust-blender-mcp**](https://github.com/EL4CTEO/rust-blender-mcp) | Blender MCP, in Rust. 20x faster tool calls. | Rust | ⭐ 1.1k |
-| [**sherwinvishesh/clara**](https://github.com/sherwinvishesh/clara) | Project management for software teams that work with coding agents. The board is Markdown… | TypeScript | ⭐ 1k |
-| [**mocasus/unprompted**](https://github.com/mocasus/unprompted) | Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked ar… | JavaScript | ⭐ 719 |
+| [**wrong-nebula/sculta**](https://github.com/wrong-nebula/sculta) | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headle… | Rust | ⭐ 17k |
+| [**HKUDS/Game-Anything**](https://github.com/HKUDS/Game-Anything) | Game-Anything: Play Games. Learn Anything | JavaScript | ⭐ 5.7k |
+| [**liebridunin1973/meshmuse**](https://github.com/liebridunin1973/meshmuse) | AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds obj… | — | ⭐ 1.4k |
+| [**EL4CTEO/rust-blender-mcp**](https://github.com/EL4CTEO/rust-blender-mcp) | Blender MCP, in Rust. 20x faster tool calls. | Rust | ⭐ 1.2k |
+| [**NVlabs/nanolize**](https://github.com/NVlabs/nanolize) | Nanolize any repository into a nano one. Half the code, and preserve all (selected) behav… | Python | ⭐ 828 |
+| [**mocasus/unprompted**](https://github.com/mocasus/unprompted) | Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked ar… | JavaScript | ⭐ 724 |
 
-<sub>Auto-updated 2026-12-09 · new repos from the last 14 days in `ai-agents`, `llm`, `rag`, `cybersecurity`</sub>
+<sub>Auto-updated 2026-12-10 · new repos from the last 14 days in `ai-agents`, `llm`, `rag`, `cybersecurity`</sub>
 <!--TRENDING:END-->
 
 <img src="./assets/theme/neon-cyan/divider.svg" width="100%" alt="" />
