@@ -142,14 +142,14 @@ Fresh repos (last 2 weeks) in AI agents, LLMs, RAG and security. Refreshed daily
 <!--TRENDING:START-->
 | Repo | What it does | Lang | Stars |
 |:--|:--|:--:|--:|
-| [**wrong-nebula/sculta**](https://github.com/wrong-nebula/sculta) | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headle… | Rust | ⭐ 25.8k |
-| [**HKUDS/Game-Anything**](https://github.com/HKUDS/Game-Anything) | Game-Anything: Play Games. Learn Anything | JavaScript | ⭐ 7.3k |
-| [**51bodila/all-uncensored-ai**](https://github.com/51bodila/all-uncensored-ai) | Your own uncensored AI on your computer or phone. One command checks your device, picks t… | Python | ⭐ 6.6k |
-| [**erkamyaman/sleepytoken**](https://github.com/erkamyaman/sleepytoken) | Spends your leftover AI tokens while you sleep, turning the ideas in your notes into proj… | Rust | ⭐ 1.5k |
+| [**wrong-nebula/sculta**](https://github.com/wrong-nebula/sculta) | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headle… | Rust | ⭐ 28.2k |
+| [**HKUDS/Game-Anything**](https://github.com/HKUDS/Game-Anything) | Game-Anything: Play Games. Learn Anything | JavaScript | ⭐ 7.7k |
+| [**51bodila/all-uncensored-ai**](https://github.com/51bodila/all-uncensored-ai) | Your own uncensored AI on your computer or phone. One command checks your device, picks t… | Python | ⭐ 7k |
+| [**walidboulanouar/freefall**](https://github.com/walidboulanouar/freefall) | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent f… | Python | ⭐ 5.8k |
+| [**erkamyaman/sleepytoken**](https://github.com/erkamyaman/sleepytoken) | Spends your leftover AI tokens while you sleep, turning the ideas in your notes into proj… | Rust | ⭐ 1.8k |
 | [**EL4CTEO/rust-blender-mcp**](https://github.com/EL4CTEO/rust-blender-mcp) | Blender MCP, in Rust. 20x faster tool calls. | Rust | ⭐ 1.5k |
-| [**liebridunin1973/meshmuse**](https://github.com/liebridunin1973/meshmuse) | AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds obj… | — | ⭐ 1.5k |
 
-<sub>Auto-updated 2026-12-14 · new repos from the last 14 days in `ai-agents`, `llm`, `rag`, `cybersecurity`</sub>
+<sub>Auto-updated 2026-12-15 · new repos from the last 14 days in `ai-agents`, `llm`, `rag`, `cybersecurity`</sub>
 <!--TRENDING:END-->
 
 <img src="./assets/theme/neon-cyan/divider.svg" width="100%" alt="" />
