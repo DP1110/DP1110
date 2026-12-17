@@ -142,14 +142,14 @@ Fresh repos (last 2 weeks) in AI agents, LLMs, RAG and security. Refreshed daily
 <!--TRENDING:START-->
 | Repo | What it does | Lang | Stars |
 |:--|:--|:--:|--:|
-| [**walidboulanouar/freefall**](https://github.com/walidboulanouar/freefall) | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent f… | Python | ⭐ 14k |
-| [**HKUDS/Game-Anything**](https://github.com/HKUDS/Game-Anything) | Game-Anything: Play Games. Learn Anything | JavaScript | ⭐ 8k |
-| [**51bodila/all-uncensored-ai**](https://github.com/51bodila/all-uncensored-ai) | Your own uncensored AI on your computer or phone. One command checks your device, picks t… | Python | ⭐ 7.1k |
-| [**erkamyaman/sleepytoken**](https://github.com/erkamyaman/sleepytoken) | Spends your leftover AI tokens while you sleep, turning the ideas in your notes into proj… | Rust | ⭐ 1.9k |
-| [**EL4CTEO/rust-blender-mcp**](https://github.com/EL4CTEO/rust-blender-mcp) | Blender MCP, in Rust. 20x faster tool calls. | Rust | ⭐ 1.5k |
-| [**warpdotdev/open-factory-spec**](https://github.com/warpdotdev/open-factory-spec) | Open Factory Spec is an open, declarative specification for building software factories. | — | ⭐ 1.4k |
+| [**walidboulanouar/freefall**](https://github.com/walidboulanouar/freefall) | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent f… | Python | ⭐ 21.8k |
+| [**HKUDS/Game-Anything**](https://github.com/HKUDS/Game-Anything) | Game-Anything: Play Games. Learn Anything | JavaScript | ⭐ 8.1k |
+| [**51bodila/all-uncensored-ai**](https://github.com/51bodila/all-uncensored-ai) | Your own uncensored AI on your computer or phone. One command checks your device, picks t… | Python | ⭐ 7.2k |
+| [**erkamyaman/sleepytoken**](https://github.com/erkamyaman/sleepytoken) | Spends your leftover AI tokens while you sleep, turning the ideas in your notes into proj… | Rust | ⭐ 2.1k |
+| [**future-agi/omega**](https://github.com/future-agi/omega) | Next-generation open-source framework for long-running, self-improving autonomous AI agen… | TypeScript | ⭐ 1.6k |
+| [**warpdotdev/open-factory-spec**](https://github.com/warpdotdev/open-factory-spec) | Open Factory Spec is an open, declarative specification for building software factories. | — | ⭐ 1.5k |
 
-<sub>Auto-updated 2026-12-16 · new repos from the last 14 days in `ai-agents`, `llm`, `rag`, `cybersecurity`</sub>
+<sub>Auto-updated 2026-12-17 · new repos from the last 14 days in `ai-agents`, `llm`, `rag`, `cybersecurity`</sub>
 <!--TRENDING:END-->
 
 <img src="./assets/theme/neon-cyan/divider.svg" width="100%" alt="" />
