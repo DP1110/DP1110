@@ -142,14 +142,14 @@ Fresh repos (last 2 weeks) in AI agents, LLMs, RAG and security. Refreshed daily
 <!--TRENDING:START-->
 | Repo | What it does | Lang | Stars |
 |:--|:--|:--:|--:|
-| [**walidboulanouar/freefall**](https://github.com/walidboulanouar/freefall) | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent f… | Python | ⭐ 34.6k |
-| [**51bodila/all-uncensored-ai**](https://github.com/51bodila/all-uncensored-ai) | Your own uncensored AI on your computer or phone. One command checks your device, picks t… | Python | ⭐ 8.2k |
-| [**future-agi/omega**](https://github.com/future-agi/omega) | Next-generation open-source framework for long-running, self-improving autonomous AI agen… | TypeScript | ⭐ 2.3k |
-| [**erkamyaman/sleepytoken**](https://github.com/erkamyaman/sleepytoken) | Spends your leftover AI tokens while you sleep, turning the ideas in your notes into proj… | Rust | ⭐ 2.3k |
-| [**Bndrwe/bob**](https://github.com/Bndrwe/bob) | 3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies. | Python | ⭐ 1.7k |
-| [**warpdotdev/open-factory-spec**](https://github.com/warpdotdev/open-factory-spec) | Open Factory Spec is an open, declarative specification for building software factories. | — | ⭐ 1.7k |
+| [**walidboulanouar/freefall**](https://github.com/walidboulanouar/freefall) | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent f… | Python | ⭐ 37.2k |
+| [**51bodila/all-uncensored-ai**](https://github.com/51bodila/all-uncensored-ai) | Your own uncensored AI on your computer or phone. One command checks your device, picks t… | Python | ⭐ 8.3k |
+| [**Bndrwe/bob**](https://github.com/Bndrwe/bob) | 3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies. | Python | ⭐ 2.6k |
+| [**future-agi/omega**](https://github.com/future-agi/omega) | Next-generation open-source framework for long-running, self-improving autonomous AI agen… | TypeScript | ⭐ 2.5k |
+| [**erkamyaman/sleepytoken**](https://github.com/erkamyaman/sleepytoken) | Spends your leftover AI tokens while you sleep, turning the ideas in your notes into proj… | Rust | ⭐ 2.4k |
+| [**stencil-hq/tern**](https://github.com/stencil-hq/tern) | ⌥ Terminal with the workspace wired in. Built by Stencil Labs. | Rust | ⭐ 2.1k |
 
-<sub>Auto-updated 2026-12-20 · new repos from the last 14 days in `ai-agents`, `llm`, `rag`, `cybersecurity`</sub>
+<sub>Auto-updated 2026-12-21 · new repos from the last 14 days in `ai-agents`, `llm`, `rag`, `cybersecurity`</sub>
 <!--TRENDING:END-->
 
 <img src="./assets/theme/neon-cyan/divider.svg" width="100%" alt="" />
