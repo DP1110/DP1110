@@ -18,7 +18,7 @@
   <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.300;1" dur="1.00s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0" keyTimes="0;0.300;1" dur="1.00s" fill="freeze"/><circle cx="36" cy="104" r="5" fill="#00D9FF"/>
     <text x="50" y="108" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#E8F1F5">Python</text>
     <rect x="200" y="99" width="140" height="6" rx="3" fill="#33414B" fill-opacity="0.35"/>
-    <rect x="200" y="99" width="103.4" height="6" rx="3" fill="#00D9FF"><animate attributeName="width" values="0;0;103.4" keyTimes="0;0.357;1" dur="1.40s" fill="freeze"/></rect>
+    <rect x="200" y="99" width="103.5" height="6" rx="3" fill="#00D9FF"><animate attributeName="width" values="0;0;103.5" keyTimes="0;0.357;1" dur="1.40s" fill="freeze"/></rect>
     <text x="390" y="108" text-anchor="end" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="600" fill="#9AA7AF">73.9%</text></g><g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.364;1" dur="1.10s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0" keyTimes="0;0.364;1" dur="1.10s" fill="freeze"/><circle cx="36" cy="129" r="5" fill="#0099FF"/>
     <text x="50" y="133" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#E8F1F5">HTML</text>
     <rect x="200" y="124" width="140" height="6" rx="3" fill="#33414B" fill-opacity="0.35"/>
