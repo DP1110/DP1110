@@ -142,14 +142,14 @@ Fresh repos (last 2 weeks) in AI agents, LLMs, RAG and security. Refreshed daily
 <!--TRENDING:START-->
 | Repo | What it does | Lang | Stars |
 |:--|:--|:--:|--:|
-| [**walidboulanouar/freefall**](https://github.com/walidboulanouar/freefall) | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent f… | Python | ⭐ 40.8k |
-| [**51bodila/all-uncensored-ai**](https://github.com/51bodila/all-uncensored-ai) | Your own uncensored AI on your computer or phone. One command checks your device, picks t… | Python | ⭐ 8.4k |
-| [**Bndrwe/bob**](https://github.com/Bndrwe/bob) | A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependen… | Python | ⭐ 3.3k |
-| [**future-agi/omega**](https://github.com/future-agi/omega) | Next-generation open-source framework for long-running, self-improving autonomous AI agen… | TypeScript | ⭐ 2.9k |
-| [**Sudhendra/pretrain-index**](https://github.com/Sudhendra/pretrain-index) | Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 front… | TypeScript | ⭐ 1.7k |
-| [**O2eg/prompt-and-agent-engineering**](https://github.com/O2eg/prompt-and-agent-engineering) | A practical guide to prompt engineering and agentic software development, from writing an… | Python | ⭐ 1.3k |
+| [**walidboulanouar/freefall**](https://github.com/walidboulanouar/freefall) | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent f… | Python | ⭐ 42.1k |
+| [**Bndrwe/bob**](https://github.com/Bndrwe/bob) | A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependen… | Python | ⭐ 3.6k |
+| [**Sudhendra/pretrain-index**](https://github.com/Sudhendra/pretrain-index) | Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 front… | TypeScript | ⭐ 1.8k |
+| [**rustyardorg/rustyard**](https://github.com/rustyardorg/rustyard) | Free, open-source app store and package manager for Rust apps. Includes an MCP server for… | Rust | ⭐ 1.4k |
+| [**51bodila/awesome-chatgpt-trading**](https://github.com/51bodila/awesome-chatgpt-trading) | Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trad… | Python | ⭐ 1.2k |
+| [**Exploit-Garbage/Plumb**](https://github.com/Exploit-Garbage/Plumb) | Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted… | Python | ⭐ 910 |
 
-<sub>Auto-updated 2026-12-23 · new repos from the last 14 days in `ai-agents`, `llm`, `rag`, `cybersecurity`</sub>
+<sub>Auto-updated 2026-12-24 · new repos from the last 14 days in `ai-agents`, `llm`, `rag`, `cybersecurity`</sub>
 <!--TRENDING:END-->
 
 <img src="./assets/theme/neon-cyan/divider.svg" width="100%" alt="" />
