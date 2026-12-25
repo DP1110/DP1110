@@ -142,14 +142,14 @@ Fresh repos (last 2 weeks) in AI agents, LLMs, RAG and security. Refreshed daily
 <!--TRENDING:START-->
 | Repo | What it does | Lang | Stars |
 |:--|:--|:--:|--:|
-| [**walidboulanouar/freefall**](https://github.com/walidboulanouar/freefall) | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent f… | Python | ⭐ 42.1k |
-| [**Bndrwe/bob**](https://github.com/Bndrwe/bob) | A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependen… | Python | ⭐ 3.6k |
+| [**walidboulanouar/freefall**](https://github.com/walidboulanouar/freefall) | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent f… | Python | ⭐ 43.1k |
+| [**Bndrwe/bob**](https://github.com/Bndrwe/bob) | A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependen… | Python | ⭐ 4k |
 | [**Sudhendra/pretrain-index**](https://github.com/Sudhendra/pretrain-index) | Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 front… | TypeScript | ⭐ 1.8k |
-| [**rustyardorg/rustyard**](https://github.com/rustyardorg/rustyard) | Free, open-source app store and package manager for Rust apps. Includes an MCP server for… | Rust | ⭐ 1.4k |
-| [**51bodila/awesome-chatgpt-trading**](https://github.com/51bodila/awesome-chatgpt-trading) | Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trad… | Python | ⭐ 1.2k |
-| [**Exploit-Garbage/Plumb**](https://github.com/Exploit-Garbage/Plumb) | Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted… | Python | ⭐ 910 |
+| [**rustyardorg/rustyard**](https://github.com/rustyardorg/rustyard) | Free, open-source app store and package manager for Rust apps. Includes an MCP server for… | Rust | ⭐ 1.6k |
+| [**Exploit-Garbage/Plumb**](https://github.com/Exploit-Garbage/Plumb) | Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted… | Python | ⭐ 936 |
+| [**A7s-AI/a7s-builder**](https://github.com/A7s-AI/a7s-builder) | Wish-driven coding for production-grade products — Agent-native full-stack builder for Cl… | TypeScript | ⭐ 877 |
 
-<sub>Auto-updated 2026-12-24 · new repos from the last 14 days in `ai-agents`, `llm`, `rag`, `cybersecurity`</sub>
+<sub>Auto-updated 2026-12-25 · new repos from the last 14 days in `ai-agents`, `llm`, `rag`, `cybersecurity`</sub>
 <!--TRENDING:END-->
 
 <img src="./assets/theme/neon-cyan/divider.svg" width="100%" alt="" />
