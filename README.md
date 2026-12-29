@@ -142,14 +142,14 @@ Fresh repos (last 2 weeks) in AI agents, LLMs, RAG and security. Refreshed daily
 <!--TRENDING:START-->
 | Repo | What it does | Lang | Stars |
 |:--|:--|:--:|--:|
-| [**walidboulanouar/freefall**](https://github.com/walidboulanouar/freefall) | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent f… | Python | ⭐ 45.8k |
-| [**Bndrwe/bob**](https://github.com/Bndrwe/bob) | A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependenci… | Python | ⭐ 4.5k |
+| [**Bndrwe/bob**](https://github.com/Bndrwe/bob) | A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependenci… | Python | ⭐ 4.7k |
 | [**superdesk-one/superdesk**](https://github.com/superdesk-one/superdesk) | AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server… | — | ⭐ 2.1k |
 | [**Sudhendra/pretrain-index**](https://github.com/Sudhendra/pretrain-index) | Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 front… | TypeScript | ⭐ 1.8k |
-| [**pingdotgg/t3os**](https://github.com/pingdotgg/t3os) | An OS for your agents. Pretty sloppy. Early alpha. Be careful. | Python | ⭐ 1.7k |
-| [**thom-heinrich/piratecontextprotocol**](https://github.com/thom-heinrich/piratecontextprotocol) | A link is all you need to connect your LLM to anything you control. That's the premise be… | Python | ⭐ 1.2k |
+| [**pingdotgg/t3os**](https://github.com/pingdotgg/t3os) | An OS for your agents. Pretty sloppy. Early alpha. Be careful. | Python | ⭐ 1.8k |
+| [**thom-heinrich/piratecontextprotocol**](https://github.com/thom-heinrich/piratecontextprotocol) | A link is all you need to connect your LLM to anything you control. That's the premise be… | Python | ⭐ 1.3k |
+| [**erfanzar/inferrax**](https://github.com/erfanzar/inferrax) | Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95… | Rust | ⭐ 1.1k |
 
-<sub>Auto-updated 2026-12-28 · new repos from the last 14 days in `ai-agents`, `llm`, `rag`, `cybersecurity`</sub>
+<sub>Auto-updated 2026-12-29 · new repos from the last 14 days in `ai-agents`, `llm`, `rag`, `cybersecurity`</sub>
 <!--TRENDING:END-->
 
 <img src="./assets/theme/neon-cyan/divider.svg" width="100%" alt="" />
