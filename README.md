@@ -142,14 +142,14 @@ Fresh repos (last 2 weeks) in AI agents, LLMs, RAG and security. Refreshed daily
 <!--TRENDING:START-->
 | Repo | What it does | Lang | Stars |
 |:--|:--|:--:|--:|
-| [**DeadInternetStudios/wet-pixels**](https://github.com/DeadInternetStudios/wet-pixels) | Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any ga… | Python | ⭐ 4.4k |
-| [**pingdotgg/t3os**](https://github.com/pingdotgg/t3os) | An OS for your agents. Pretty sloppy. Early alpha. Be careful. | Python | ⭐ 2.2k |
-| [**thom-heinrich/piratecontextprotocol**](https://github.com/thom-heinrich/piratecontextprotocol) | New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screen… | Python | ⭐ 2.2k |
+| [**DeadInternetStudios/wet-pixels**](https://github.com/DeadInternetStudios/wet-pixels) | Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any ga… | Python | ⭐ 5.7k |
+| [**colombo-77/Trapman**](https://github.com/colombo-77/Trapman) | Endless honeypot maze for AI attack agents | JavaScript | ⭐ 2.8k |
+| [**pingdotgg/t3os**](https://github.com/pingdotgg/t3os) | An OS for your agents. Pretty sloppy. Early alpha. Be careful. | Python | ⭐ 2.4k |
+| [**thom-heinrich/piratecontextprotocol**](https://github.com/thom-heinrich/piratecontextprotocol) | New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screen… | Python | ⭐ 2.3k |
 | [**andrew-babo/gflow4ai**](https://github.com/andrew-babo/gflow4ai) | GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Curso… | TypeScript | ⭐ 2.2k |
 | [**superdesk-one/superdesk**](https://github.com/superdesk-one/superdesk) | Tokenized stocks next to the real share price, and 22 market radars for crypto and stocks… | — | ⭐ 2k |
-| [**Sudhendra/pretrain-index**](https://github.com/Sudhendra/pretrain-index) | Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 front… | TypeScript | ⭐ 1.8k |
 
-<sub>Auto-updated 2027-01-01 · new repos from the last 14 days in `ai-agents`, `llm`, `rag`, `cybersecurity`</sub>
+<sub>Auto-updated 2027-01-02 · new repos from the last 14 days in `ai-agents`, `llm`, `rag`, `cybersecurity`</sub>
 <!--TRENDING:END-->
 
 <img src="./assets/theme/neon-cyan/divider.svg" width="100%" alt="" />
